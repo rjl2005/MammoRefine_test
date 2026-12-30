@@ -1,0 +1,5 @@
+-r requirements.txt
+torchvision==0.23.0
+transformers==4.53.3
+accelerate>=1.0,<2
+bitsandbytes>=0.45,<1
